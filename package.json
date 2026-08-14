@@ -1,0 +1,19 @@
+{
+  "name": "dsh-notify",
+  "version": "1.0.0",
+  "description": "DSH 桌面通知插件:审批、模型提问、任务完成、出错时通过系统通知、标题闪烁与声音提醒用户(动态 Cordis 插件,Host + Client 双端)",
+  "license": "MIT",
+  "main": "src/host.js",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "lint": "node -e \"new Function(require('fs').readFileSync('src/host.js','utf8'))\" && node -e \"new Function(require('fs').readFileSync('src/client.js','utf8'))\""
+  },
+  "keywords": [
+    "dsh",
+    "cordis",
+    "notification",
+    "plugin"
+  ]
+}
